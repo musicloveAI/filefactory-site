@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>支援 Support｜文件工廠區 File Factory</title>
+<meta name="description" content="文件工廠區（File Factory）支援：訂閱、取消、恢復購買與常見問題。">
+<meta name="theme-color" content="#0D0A08">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%201024%201024%22%20role%3D%22img%22%20aria-label%3D%22File%20Factory%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22fgf%22%20gradientUnits%3D%22userSpaceOnUse%22%20x1%3D%22200%22%20y1%3D%22164%22%20x2%3D%22840%22%20y2%3D%22864%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23FFC478%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23F28538%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23C45416%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22fhf%22%20gradientUnits%3D%22userSpaceOnUse%22%20cx%3D%22512%22%20cy%3D%22512%22%20r%3D%22520%22%3E%3Cstop%20offset%3D%22.385%22%20stop-color%3D%22%23F28538%22%20stop-opacity%3D%22.42%22%2F%3E%3Cstop%20offset%3D%22.723%22%20stop-color%3D%22%23F28538%22%20stop-opacity%3D%22.1%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23F28538%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221024%22%20height%3D%221024%22%20rx%3D%22230%22%20fill%3D%22%230D0A08%22%2F%3E%3Ccircle%20cx%3D%22512%22%20cy%3D%22512%22%20r%3D%22520%22%20fill%3D%22url%28%23fhf%29%22%2F%3E%3Cpath%20d%3D%22M573.5%20236.8L559.4%20159.2L464.6%20159.2L450.5%20236.8A282%20282%200%200%200%20360.9%20273.9L360.9%20273.9L296%20229L229%20296L273.9%20360.9A282%20282%200%200%200%20236.8%20450.5L236.8%20450.5L159.2%20464.6L159.2%20559.4L236.8%20573.5A282%20282%200%200%200%20273.9%20663.1L273.9%20663.1L229%20728L296%20795L360.9%20750.1A282%20282%200%200%200%20450.5%20787.2L450.5%20787.2L464.6%20864.8L559.4%20864.8L573.5%20787.2A282%20282%200%200%200%20663.1%20750.1L663.1%20750.1L728%20795L795%20728L750.1%20663.1A282%20282%200%200%200%20787.2%20573.5L787.2%20573.5L864.8%20559.4L864.8%20464.6L787.2%20450.5A282%20282%200%200%200%20750.1%20360.9L750.1%20360.9L795%20296L728%20229L663.1%20273.9A282%20282%200%200%200%20573.5%20236.8Z%22%20fill%3D%22url%28%23fgf%29%22%20stroke%3D%22%23FFDEAA%22%20stroke-opacity%3D%22.75%22%20stroke-width%3D%225%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22512%22%20cy%3D%22512%22%20r%3D%22214%22%20fill%3D%22%23261408%22%20fill-opacity%3D%22.55%22%2F%3E%3Cpath%20d%3D%22M425%20650H599Q619%20650%20619%20630V440L553%20374H425Q405%20374%20405%20394V630Q405%20650%20425%20650Z%22%20fill%3D%22%23FFF7EC%22%2F%3E%3Cpath%20d%3D%22M553%20374V428Q553%20440%20565%20440H619Z%22%20fill%3D%22%23F6C494%22%2F%3E%3Cg%20fill%3D%22%23E8782C%22%3E%3Crect%20x%3D%22439%22%20y%3D%22480%22%20width%3D%22146%22%20height%3D%2220%22%20rx%3D%2210%22%2F%3E%3Crect%20x%3D%22439%22%20y%3D%22526%22%20width%3D%22146%22%20height%3D%2220%22%20rx%3D%2210%22%2F%3E%3Crect%20x%3D%22439%22%20y%3D%22572%22%20width%3D%2292%22%20height%3D%2220%22%20rx%3D%2210%22%2F%3E%3C%2Fg%3E%3Cpolygon%20points%3D%22846%2C132%20838.2%2C174.2%20796%2C182%20838.2%2C189.8%20846%2C232%20853.8%2C189.8%20896%2C182%20853.8%2C174.2%22%20fill%3D%22%23FFECCC%22%2F%3E%3Cpolygon%20points%3D%22168%2C744%20163.3%2C769.3%20138%2C774%20163.3%2C778.7%20168%2C804%20172.7%2C778.7%20198%2C774%20172.7%2C769.3%22%20fill%3D%22%23FFDEB4%22%20fill-opacity%3D%22.8%22%2F%3E%3Cpolygon%20points%3D%22880%2C808%20876.9%2C824.9%20860%2C828%20876.9%2C831.1%20880%2C848%20883.1%2C831.1%20900%2C828%20883.1%2C824.9%22%20fill%3D%22%23FFDEB4%22%20fill-opacity%3D%22.6%22%2F%3E%3C%2Fsvg%3E">
+<style>
+:root{--bg:#0D0A08;--ink:#F7EEE3;--accent:#F28538;--muted:#B9A999;--card:#17110D;--line:#33261C;--soft:#22170F;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Hiragino Sans","Noto Sans TC","Noto Sans JP","Microsoft JhengHei",system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:#FFC478}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:5;background:rgba(13,10,8,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;line-height:1.2;margin-right:auto}
+.brand small{display:block;font-weight:600;color:var(--muted);font-size:13px}
+.logo{display:block;flex:none;border-radius:22.5%;box-shadow:0 0 0 1px var(--line)}
+.sw{display:flex;border:1.5px solid var(--muted);border-radius:999px;overflow:hidden;flex:none}
+.sw a{padding:4px 11px;font-size:14px;font-weight:700;text-decoration:none;color:var(--ink)}
+.sw a+a{border-left:1.5px solid var(--muted)}
+.sw .s-zh{background:var(--accent);color:var(--bg)}
+body:has(#en:target) .sw .s-zh,body:has(#ja:target) .sw .s-zh{background:transparent;color:var(--ink)}
+body:has(#en:target) .sw .s-en,body:has(#ja:target) .sw .s-ja{background:var(--accent);color:var(--bg)}
+.lang{display:none;scroll-margin-top:90px}
+#zh{display:block}
+#en:target,#ja:target{display:block}
+#en:target~#zh,#ja:target~#zh{display:none}
+main{padding:8px 0 40px}
+h1{font-size:34px;line-height:1.25;margin:28px 0 8px;letter-spacing:.01em}
+h2{font-size:24px;line-height:1.3;margin:44px 0 12px}
+h3{font-size:19px;line-height:1.35;margin:0 0 6px}
+p{margin:0 0 14px}
+ul,ol{padding-left:1.3em;margin:0 0 14px}
+li{margin:4px 0}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.hero{text-align:center;padding:28px 0 8px}
+.hero .logo{margin:0 auto 8px;box-shadow:0 0 0 1px var(--line),0 10px 40px rgba(242,133,56,.25)}
+.hero h1{margin:12px 0 0;font-size:40px}
+.hero .sub{font-size:18px;font-weight:700;color:var(--muted);margin:0 0 10px}
+.hero .tag{font-size:19px;max-width:580px;margin:0 auto 20px}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:800;padding:12px 24px;border-radius:14px}
+.btn:hover{color:var(--bg);background:#FFA35C}
+.btn .soon{display:block;font-size:12px;font-weight:700;opacity:.8}
+.promise{margin:36px 0 8px;background:linear-gradient(160deg,#2B170A,#1A0F08);border:1px solid #5A3216;border-radius:24px;padding:28px 22px;text-align:center}
+.promise .big{font-size:36px;font-weight:900;line-height:1.25;margin:0 0 10px;color:#FFC478}
+.promise p{margin:0 0 10px}
+.cards{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:640px){.cards.two{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
+.card ul{margin-bottom:0}
+.tblwrap{overflow-x:auto;margin:0 0 14px;border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+thead th{background:var(--soft);font-weight:800;white-space:nowrap}
+th,td{min-width:6.5em}
+td:first-child{color:var(--muted);min-width:10.5em}
+.doc h2{font-size:21px;margin:34px 0 8px;padding-top:6px}
+.doc .eff{display:inline-block;background:var(--soft);border-radius:10px;padding:4px 12px;font-weight:700;font-size:15px}
+.hl{background:var(--soft);border-left:5px solid var(--accent);border-radius:12px;padding:14px 16px;margin:18px 0}
+.hl strong{font-size:20px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin:10px 0}
+summary{font-weight:800;cursor:pointer}
+details[open] summary{margin-bottom:8px}
+details>:last-child{margin-bottom:0}
+footer{margin-top:48px;border-top:1px solid var(--line);padding:22px 0 30px;text-align:center}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-bottom:10px}
+footer nav a{font-weight:700;text-decoration:none}
+footer nav a[aria-current]{color:var(--ink)}
+footer p{margin:4px 0;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<!-- 本站不使用 cookie、分析、追蹤、外部字型或任何第三方腳本。由 tools/site/build_site.py 產生，要改內容請改那支再重跑。 -->
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg class="logo" width="40" height="40" viewBox="0 0 1024 1024" role="img" aria-label="文件工廠區 File Factory" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="fg0" gradientUnits="userSpaceOnUse" x1="200" y1="164" x2="840" y2="864"><stop offset="0" stop-color="#FFC478"/><stop offset=".5" stop-color="#F28538"/><stop offset="1" stop-color="#C45416"/></linearGradient><radialGradient id="fh0" gradientUnits="userSpaceOnUse" cx="512" cy="512" r="520"><stop offset=".385" stop-color="#F28538" stop-opacity=".42"/><stop offset=".723" stop-color="#F28538" stop-opacity=".1"/><stop offset="1" stop-color="#F28538" stop-opacity="0"/></radialGradient></defs><rect width="1024" height="1024" rx="230" fill="#0D0A08"/><circle cx="512" cy="512" r="520" fill="url(#fh0)"/><path d="M573.5 236.8L559.4 159.2L464.6 159.2L450.5 236.8A282 282 0 0 0 360.9 273.9L360.9 273.9L296 229L229 296L273.9 360.9A282 282 0 0 0 236.8 450.5L236.8 450.5L159.2 464.6L159.2 559.4L236.8 573.5A282 282 0 0 0 273.9 663.1L273.9 663.1L229 728L296 795L360.9 750.1A282 282 0 0 0 450.5 787.2L450.5 787.2L464.6 864.8L559.4 864.8L573.5 787.2A282 282 0 0 0 663.1 750.1L663.1 750.1L728 795L795 728L750.1 663.1A282 282 0 0 0 787.2 573.5L787.2 573.5L864.8 559.4L864.8 464.6L787.2 450.5A282 282 0 0 0 750.1 360.9L750.1 360.9L795 296L728 229L663.1 273.9A282 282 0 0 0 573.5 236.8Z" fill="url(#fg0)" stroke="#FFDEAA" stroke-opacity=".75" stroke-width="5" stroke-linejoin="round"/><circle cx="512" cy="512" r="214" fill="#261408" fill-opacity=".55"/><path d="M425 650H599Q619 650 619 630V440L553 374H425Q405 374 405 394V630Q405 650 425 650Z" fill="#FFF7EC"/><path d="M553 374V428Q553 440 565 440H619Z" fill="#F6C494"/><g fill="#E8782C"><rect x="439" y="480" width="146" height="20" rx="10"/><rect x="439" y="526" width="146" height="20" rx="10"/><rect x="439" y="572" width="92" height="20" rx="10"/></g><polygon points="846,132 838.2,174.2 796,182 838.2,189.8 846,232 853.8,189.8 896,182 853.8,174.2" fill="#FFECCC"/><polygon points="168,744 163.3,769.3 138,774 163.3,778.7 168,804 172.7,778.7 198,774 172.7,769.3" fill="#FFDEB4" fill-opacity=".8"/><polygon points="880,808 876.9,824.9 860,828 876.9,831.1 880,848 883.1,831.1 900,828 883.1,824.9" fill="#FFDEB4" fill-opacity=".6"/></svg><span>文件工廠區<small>File Factory</small></span></a>
+<nav class="sw" aria-label="語言 Language 言語"><a class="s-zh" href="#zh" lang="zh-Hant">中文</a><a class="s-en" href="#en" lang="en">English</a><a class="s-ja" href="#ja" lang="ja">日本語</a></nav>
+</div></header>
+<main class="wrap">
+<section id="en" class="lang" lang="en">
+
+<article class="doc">
+<h1>Support</h1>
+<p>Having trouble? Check the questions below first. If you can't find an answer, email us: <a href="mailto:harveyyun8622@gmail.com">harveyyun8622@gmail.com</a></p>
+
+<h2>Subscription</h2>
+
+<details open><summary>Can I use the app without subscribing?</summary>
+<p>Yes, for as long as you like. The free version includes every tool, one job at a time, with full-resolution results and no added marks. The tools that combine many files into one (stitch screenshots, merge PDFs, images to PDF, encrypted ZIP) are free too.</p>
+</details>
+
+<details><summary>What does the subscription add, and how much is it?</summary>
+<ul><li>Batch processing for photos and videos (up to 50 picked from Photos at once)</li><li>Unlimited ID watermarks (the free version has 4 per month)</li><li>Quick Flows: save your settings as one tap</li><li>No length limit for video compress and convert codec (the free version handles up to 3 minutes)</li></ul>
+<p>There is a monthly and a yearly plan. Prices are the ones shown in the app and on the App Store; open Settings → Subscription in the app to see the price for your region. There is no free trial.</p>
+</details>
+
+<details><summary>How do I cancel?</summary>
+<p>On your iPhone or iPad: Settings › your name › Subscriptions › File Factory › Cancel Subscription. In the app, Settings → Manage Subscription opens the same screen.</p>
+<ul><li>Cancel at least 24 hours before the end of the current period, or it renews automatically.</li><li>After you cancel, you keep access until the end of the current period.</li><li>Deleting the app does not cancel the subscription.</li></ul>
+</details>
+
+<details><summary>I subscribed, but the app shows the free version</summary>
+<ol><li>Make sure the device is online, then close the app from the app switcher and open it again.</li><li>In the app, go to Settings → Restore Purchases.</li><li>Check that the device is signed in to the Apple Account you subscribed with (File Factory should appear under iPhone Settings › your name › Subscriptions).</li></ol>
+<p>If that doesn't help, email us and tell us the plan and expiry date shown on the Subscriptions screen.</p>
+</details>
+
+<details><summary>I subscribed, but the Share sheet says I need to subscribe</summary>
+<p>Open the File Factory app once. That refreshes the subscription status; then go back to the Share sheet.</p>
+</details>
+
+<details><summary>The app says my last renewal payment didn't go through</summary>
+<p>Usually the payment method has expired or was declined. Update it from Settings → Manage Subscription in the app, or iPhone Settings › your name › Payment &amp; Shipping. Once Apple collects the payment, the subscription resumes by itself.</p>
+</details>
+
+<details><summary>Will I lose my Quick Flows when the subscription ends?</summary>
+<p>No. They are kept, just locked. Resubscribe and they work again without saving them a second time. Files you've already made aren't affected either.</p>
+</details>
+
+<details><summary>New phone or reinstall: is my subscription still there?</summary>
+<p>Yes. Sign in with the same Apple Account, go online and open the app; it is recognized automatically. If not, use Settings → Restore Purchases. Quick Flows and settings live on the device, so whether they move to a new phone depends on whether you restore from a backup.</p>
+</details>
+
+<details><summary>How do I get a refund?</summary>
+<p>All payments are handled by Apple. Request one at <a href="https://reportaproblem.apple.com/" rel="noopener">reportaproblem.apple.com</a>.</p>
+</details>
+
+<h2>Using the app</h2>
+
+<details><summary>Are my files uploaded?</summary>
+<p>No. Everything is processed on your device. The app has no server and collects no data. See the <a href="privacy.html#en">Privacy Policy</a>.</p>
+</details>
+
+<details><summary>Does the app change my original files?</summary>
+<p>No. It works on copies, and your originals are never modified or deleted. A result leaves the app only when you tap Save to Photos, Save to Files or Share.</p>
+</details>
+
+<details><summary>Why are some tools missing?</summary>
+<p>The app only lists what can be done with the files you picked. Pick a video and the PDF tools won't appear; some tools take one file at a time and won't appear if you picked several. Go back a step and change your selection.</p>
+</details>
+
+<details><summary>My video is longer than 3 minutes and I'm on the free version</summary>
+<p>Use Trim first to cut it to 3 minutes or less, then compress or convert it. Or subscribe: the subscription has no length limit.</p>
+</details>
+
+<details><summary>How many ID watermarks do I get each month?</summary>
+<p>The free version has 4 per month. The count resets on the 1st and unused ones don't roll over. One is used only when the output succeeds. The subscription is unlimited.</p>
+</details>
+
+<details><summary>Compress to Size gave me a bigger file than I asked for, or lower quality</summary>
+<p>There is a limit to how small a file can go. The app lowers quality first, then dimensions; if the target can't be reached, it gives you the smallest result it could make and says so on the result screen. Compressing a PDF re-renders every page as an image, so text becomes part of the picture and can no longer be selected.</p>
+</details>
+
+<details><summary>Can it open 7z or RAR?</summary>
+<p>Only ZIP for now, including AES-encrypted ZIPs.</p>
+</details>
+
+<details><summary>I forgot the password for an encrypted ZIP or PDF</summary>
+<p>Only you know the password. The app doesn't store it, and we can't recover it.</p>
+</details>
+
+<h2>Contact</h2>
+<p><a href="mailto:harveyyun8622@gmail.com">harveyyun8622@gmail.com</a> · One independent developer; replies usually within a few days.</p>
+<p class="muted">When reporting a problem, include your device model, iOS version, which tool you used, and the type and rough size of the file. Please don't send IDs or other sensitive files. Your email is used only to reply to you.</p>
+</article>
+
+<footer><nav aria-label="Site pages"><a href="index.html#en">Home</a><a href="privacy.html#en">Privacy Policy</a><a href="terms.html#en">Terms of Use</a><a href="support.html#en" aria-current="page">Support</a></nav><p>Contact: <a href="mailto:harveyyun8622@gmail.com">harveyyun8622@gmail.com</a></p><p>© 2026 musicloveAI</p></footer>
+</section>
+<section id="ja" class="lang" lang="ja">
+
+<article class="doc">
+<h1>サポート</h1>
+<p>お困りですか？まずは下の「よくある質問」をご覧ください。解決しない場合はメールでお問い合わせください：<a href="mailto:harveyyun8622@gmail.com">harveyyun8622@gmail.com</a></p>
+
+<h2>サブスクリプション</h2>
+
+<details open><summary>登録しなくても使えますか？</summary>
+<p>はい、ずっとお使いいただけます。無料版でもすべてのツールが使え、一度に 1 件ずつ、結果はフル解像度でマークは入りません。複数のファイルを 1 つにまとめるツール（スクリーンショット結合、PDF 結合、画像を PDF に、暗号化 ZIP）も無料版で使えます。</p>
+</details>
+
+<details><summary>サブスクリプションで何が増えますか？料金は？</summary>
+<ul><li>写真と動画をまとめて処理（「写真」から一度に最大 50 個）</li><li>身分証ウォーターマークが無制限（無料版は毎月 4 枚）</li><li>クイックフロー：設定をワンタップにして保存</li><li>動画の圧縮とコーデック変換の長さが無制限（無料版は 3 分まで）</li></ul>
+<p>月額と年額があります。価格はアプリ内と App Store に表示されるものが正となります。アプリの「設定」→「サブスク版」で、お住まいの地域の価格を確認できます。無料トライアルはありません。</p>
+</details>
+
+<details><summary>解約するには？</summary>
+<p>iPhone・iPad の「設定」›［ユーザ名］›「サブスクリプション」› File Factory ›「サブスクリプションをキャンセルする」。アプリの「設定」→「サブスクリプションを管理」からも同じ画面を開けます。</p>
+<ul><li>現在の期間が終わる 24 時間前までに解約しないと、自動的に更新されます。</li><li>解約後も現在の期間が終わるまで使えます。</li><li>アプリを削除しても解約にはなりません。</li></ul>
+</details>
+
+<details><summary>登録したのに無料版と表示されます</summary>
+<ol><li>端末がインターネットにつながっていることを確認し、アプリをいったん終了してから開き直してください。</li><li>アプリの「設定」→「購入を復元」をタップしてください。</li><li>登録したときと同じ Apple アカウントでサインインしているか確認してください（iPhone の「設定」›［ユーザ名］›「サブスクリプション」に File Factory が表示されます）。</li></ol>
+<p>それでも解決しない場合は、「サブスクリプション」画面に表示されているプランと有効期限を添えてメールでお知らせください。</p>
+</details>
+
+<details><summary>登録済みなのに、共有シートで登録が必要と表示されます</summary>
+<p>File Factory アプリを一度開いてください。登録状況が更新されるので、そのあと共有シートに戻ってください。</p>
+</details>
+
+<details><summary>前回の更新の支払いができなかったと表示されます</summary>
+<p>多くの場合、お支払い方法の期限切れや残高不足が原因です。アプリの「設定」→「サブスクリプションを管理」、または iPhone の「設定」›［ユーザ名］›「お支払いと配送先」でお支払い方法を更新してください。Apple が請求に成功すると、サブスクリプションは自動的に再開します。</p>
+</details>
+
+<details><summary>サブスクリプションが終わると、保存したクイックフローは消えますか？</summary>
+<p>消えません。ロックされた状態で残り、再登録すれば保存し直さなくてもまた使えます。作成済みのファイルにも影響しません。</p>
+</details>
+
+<details><summary>機種変更や再インストールをしても、サブスクリプションは残りますか？</summary>
+<p>残ります。同じ Apple アカウントでサインインし、インターネットにつないでアプリを開けば自動で認識されます。認識されない場合は「設定」→「購入を復元」をお試しください。クイックフローと設定は端末に保存されているため、新しい端末に引き継がれるかどうかはバックアップから復元するかどうかによります。</p>
+</details>
+
+<details><summary>返金してほしい</summary>
+<p>お支払いはすべて Apple が処理します。<a href="https://reportaproblem.apple.com/" rel="noopener">reportaproblem.apple.com</a> から Apple に申請してください。</p>
+</details>
+
+<h2>使い方</h2>
+
+<details><summary>ファイルはアップロードされますか？</summary>
+<p>いいえ。すべて端末内で処理します。アプリにサーバーはなく、データも一切収集しません。詳しくは<a href="privacy.html#ja">プライバシーポリシー</a>をご覧ください。</p>
+</details>
+
+<details><summary>元のファイルは書き換えられますか？</summary>
+<p>いいえ。処理するのはコピーで、元のファイルが変更・削除されることはありません。結果は「写真に保存」「ファイルに保存」「共有」をタップしたときにだけ書き出されます。</p>
+</details>
+
+<details><summary>表示されないツールがあるのはなぜ？</summary>
+<p>選んだファイルでできることだけを表示しています。たとえば動画を選ぶと PDF のツールは表示されません。一度に 1 ファイルしか扱えないツールは、複数選ぶと表示されません。前の画面に戻って選び直してください。</p>
+</details>
+
+<details><summary>無料版で 3 分を超える動画を処理したい</summary>
+<p>先に「一部を切り出す」で 3 分以内にしてから、圧縮またはコーデック変換をしてください。サブスクリプションなら長さの制限はありません。</p>
+</details>
+
+<details><summary>身分証ウォーターマークは毎月何枚使えますか？</summary>
+<p>無料版は毎月 4 枚です。毎月 1 日にリセットされ、使わなかった分は繰り越されません。出力に成功したときにだけ 1 枚消費します。サブスクリプションは無制限です。</p>
+</details>
+
+<details><summary>指定サイズに圧縮したのに、指定より大きい／画質が落ちた</summary>
+<p>ファイルを小さくできる限界があります。アプリはまず画質を下げ、足りなければ寸法を小さくします。それでも届かない場合は、できた中で最も小さい結果をお渡しし、結果画面でその旨をお知らせします。PDF の圧縮は各ページを画像として描き直すため、文字は画像になり、選択できなくなります。</p>
+</details>
+
+<details><summary>7z や RAR は展開できますか？</summary>
+<p>現在は ZIP のみです（AES 暗号化 ZIP に対応）。</p>
+</details>
+
+<details><summary>暗号化 ZIP や PDF のパスワードを忘れました</summary>
+<p>パスワードを知っているのはお客様だけです。アプリは保存しておらず、当方でも復旧できません。</p>
+</details>
+
+<h2>お問い合わせ</h2>
+<p><a href="mailto:harveyyun8622@gmail.com">harveyyun8622@gmail.com</a>・個人で開発しています。通常、数日以内に返信します。</p>
+<p class="muted">不具合のご報告には、端末の機種、iOS のバージョン、使ったツール、ファイルの種類とおおよそのサイズを添えていただけると、原因を早く見つけられます。身分証などの機微なファイルは送らないでください。いただいたメールは返信のためだけに使います。</p>
+</article>
+
+<footer><nav aria-label="サイト内のページ"><a href="index.html#ja">ホーム</a><a href="privacy.html#ja">プライバシーポリシー</a><a href="terms.html#ja">利用規約</a><a href="support.html#ja" aria-current="page">サポート</a></nav><p>お問い合わせ：<a href="mailto:harveyyun8622@gmail.com">harveyyun8622@gmail.com</a></p><p>© 2026 musicloveAI</p></footer>
+</section>
+<section id="zh" class="lang" lang="zh-Hant">
+
+<article class="doc">
+<h1>支援</h1>
+<p>遇到問題嗎？先看看下面的常見問題；找不到答案，歡迎寫信給我們：<a href="mailto:harveyyun8622@gmail.com">harveyyun8622@gmail.com</a></p>
+
+<h2>訂閱</h2>
+
+<details open><summary>不訂閱可以用嗎？</summary>
+<p>可以，而且可以一直用。免費版每個工具都能用，一次做一份，結果是全解析度、不加任何標記。把多個檔合成一份的工具（長截圖、合併 PDF、圖片轉 PDF、加密 ZIP）免費版也能用。</p>
+</details>
+
+<details><summary>訂閱多了什麼？多少錢？</summary>
+<ul><li>照片與影片整批處理（相簿一次最多選 50 個）</li><li>證件防盜浮水印不限張數（免費版每月 4 張）</li><li>常用流程：把設定存成一鍵</li><li>影片壓縮與轉編碼不限長度（免費版 3 分鐘）</li></ul>
+<p>有月訂與年訂。價格以 App 內與 App Store 顯示為準；在 App 的「設定」→「訂閱版」可以看到你所在地區的價格。沒有免費試用。</p>
+</details>
+
+<details><summary>怎麼取消訂閱？</summary>
+<p>iPhone 或 iPad 的「設定」› 你的名字 ›「訂閱項目」› 文件工廠區 ›「取消訂閱」。App 的「設定」→「管理訂閱」也會開到同一個畫面。</p>
+<ul><li>請在當期結束前至少 24 小時取消，否則會自動續訂。</li><li>取消後可以用到當期結束。</li><li>刪除 App 不會取消訂閱。</li></ul>
+</details>
+
+<details><summary>我已經訂閱了，App 卻顯示免費版？</summary>
+<ol><li>確認裝置連得上網路，然後把 App 從多工畫面關掉再重開。</li><li>到 App 的「設定」→「恢復購買」。</li><li>確認裝置登入的是當初訂閱的同一個 Apple 帳號（iPhone「設定」› 你的名字 ›「訂閱項目」裡看得到文件工廠區）。</li></ol>
+<p>還是不行，請寫信給我們，並告訴我們「訂閱項目」畫面上顯示的方案與到期日。</p>
+</details>
+
+<details><summary>已經訂閱了，分享面板卻說要訂閱？</summary>
+<p>打開文件工廠區 App 一次，訂閱狀態就會更新，再回到分享面板即可。</p>
+</details>
+
+<details><summary>App 說上次續訂扣款沒有成功？</summary>
+<p>通常是付款方式過期或餘額不足。到 App 的「設定」→「管理訂閱」，或 iPhone「設定」› 你的名字 ›「付款與寄送」更新付款方式。Apple 補扣成功後，訂閱會自動恢復。</p>
+</details>
+
+<details><summary>訂閱到期後，我存的常用流程會不見嗎？</summary>
+<p>不會。流程都會保留，只是鎖住；重新訂閱後不用重存就能用。已經做出來的檔案也不受影響。</p>
+</details>
+
+<details><summary>換手機或重新安裝，訂閱還在嗎？</summary>
+<p>在。用同一個 Apple 帳號登入、連上網路後開 App，會自動認得；沒有的話到「設定」→「恢復購買」。常用流程與設定存在裝置上，會不會帶到新手機取決於你有沒有用備份回復。</p>
+</details>
+
+<details><summary>想退款？</summary>
+<p>所有款項由 Apple 處理，請到 <a href="https://reportaproblem.apple.com/" rel="noopener">reportaproblem.apple.com</a> 向 Apple 申請。</p>
+</details>
+
+<h2>使用</h2>
+
+<details><summary>我的檔案會上傳嗎？</summary>
+<p>不會。所有處理都在你的裝置上完成，App 沒有伺服器，也不收集任何資料。詳見<a href="privacy.html">隱私權政策</a>。</p>
+</details>
+
+<details><summary>原本的檔案會被改掉嗎？</summary>
+<p>不會。App 處理的是複本，原始檔不會被更動或刪除。結果要你按「存到照片」、「存到檔案」或「分享」才會存出去。</p>
+</details>
+
+<details><summary>為什麼有些工具沒有出現？</summary>
+<p>App 只列出你選的檔案做得了的事。例如選了影片就不會出現 PDF 工具；有些工具一次只收一個檔，選了多個就不會出現。回上一步調整選的檔案即可。</p>
+</details>
+
+<details><summary>影片超過 3 分鐘，免費版怎麼辦？</summary>
+<p>先用「截一段」把影片剪成 3 分鐘以內，再壓縮或轉編碼；或是訂閱，訂閱版不限長度。</p>
+</details>
+
+<details><summary>證件防盜浮水印每個月可以做幾張？</summary>
+<p>免費版每月 4 張，每月 1 號重新計算，沒用完的不會累積。輸出成功才會扣。訂閱版不限張數。</p>
+</details>
+
+<details><summary>壓到指定大小，結果比我要的大，或畫質變差？</summary>
+<p>檔案能壓到多小有極限。App 會先降品質，不夠再縮小尺寸；真的壓不到時會把做得到的最小結果給你，並在結果頁說明。壓縮 PDF 是逐頁重新轉成圖片，文字會變成圖、無法再選取。</p>
+</details>
+
+<details><summary>可以解 7z 或 RAR 嗎？</summary>
+<p>目前只支援 ZIP（包含 AES 加密的 ZIP）。</p>
+</details>
+
+<details><summary>我忘記加密 ZIP 或 PDF 的密碼了</summary>
+<p>密碼只有你知道，App 不會儲存，我們也無法找回。</p>
+</details>
+
+<h2>聯絡我們</h2>
+<p><a href="mailto:harveyyun8622@gmail.com">harveyyun8622@gmail.com</a>．個人獨立開發，通常幾天內回覆。</p>
+<p class="muted">回報問題時，附上裝置型號、iOS 版本、用的是哪個工具、檔案的種類與大概大小，會幫我們更快找到問題。請不要把證件或其他敏感檔案寄給我們。你寄來的信只會用來回覆你。</p>
+</article>
+
+<footer><nav aria-label="網站頁面"><a href="index.html">首頁</a><a href="privacy.html">隱私權政策</a><a href="terms.html">使用條款</a><a href="support.html" aria-current="page">支援</a></nav><p>聯絡：<a href="mailto:harveyyun8622@gmail.com">harveyyun8622@gmail.com</a></p><p>© 2026 musicloveAI</p></footer>
+</section>
+</main>
+</body>
+</html>
